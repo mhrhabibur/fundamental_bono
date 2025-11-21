@@ -38,9 +38,7 @@ body {
   align-items: center;
   gap: 25px;
 }
-.contact {
-  font-style: italic;
-}
+
 
 .header .header-right i {
   margin-right: 5px;
